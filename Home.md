@@ -21,6 +21,7 @@ It works on both F100 and F200 transparently (i.e. you do not need to release se
 * YUV layers
 * F200 touchscreen
 * Interrupts
+* Controlling clock speed
 
 # Documentation
 There is an API reference which I've uploaded here: [https://www.gp2x.dev/orcus](https://www.gp2x.dev/orcus)
