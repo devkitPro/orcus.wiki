@@ -7,7 +7,7 @@ It works on both F100 and F200 transparently (i.e. you do not need to release se
 ## Current features
 * Buttons
 * RGB layers (palette modes not yet fully supported)
-* ARM940T
+* [[ARM940T]]
 * Audio
 * SD card (read-only at present)
 * UART (by default set up with 11520 8N1 serial)
