@@ -11,4 +11,14 @@ Have a look at the [devkitPro pacman documentation](https://devkitpro.org/wiki/d
 # First project
 
 ## Running via JTAG/debugging
+If you look in the `scripts/` directory of the Orcus code, you'll find a template openocd config file for use with the GP2X. You may need to tweak this depending on which interface you use (I have Segger J-Link which works well, but have also had success with an FTDI-based interface from Olimex). For those without a breakout board, you can find some schematics for a board which can be built cheaply [here](https://www.gp2x.dev/devboard/).
+
+sudo openocd -f gp2x-openocd.cfg
+
+$DEVKITARM/bin/arm-none-eabi-gdb
+exec-file YOUR.elf
+target remote localhost:3333
+load
+
+cont
 
