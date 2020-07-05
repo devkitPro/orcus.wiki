@@ -12,6 +12,16 @@ Have a look at the [devkitPro pacman documentation](https://devkitpro.org/wiki/d
 
 As a first project, I'd recommend you take a simple example like `framebuffer` from [gp2x-examples](https://github.com/devkitPro/gp2x-examples) and copy it.
 
+If you look at the top of the `Makefile`, you'll see the following:
+```makefile
+#---------------------------------------------------------------------------------
+TITLE := Framebuffer Example
+MKO2X_PARAMS := --icon icon.bin
+#---------------------------------------------------------------------------------
+```
+
+This is probably the only bit you'll need to customise for most projects. You can change the title, and icon.bmp, then type `make`. If all is well, you should end up with an o2x file, which you can now run on a GP2X. Change `source/main.c`, and add your own source/include files (in `include/`) to write your own application.
+
 ## Running via JTAG/debugging
 If you look in the `scripts/` directory of the Orcus code, you'll find a template openocd config file for use with the GP2X. You may need to tweak this depending on which interface you use (I have Segger J-Link which works well, but have also had success with an FTDI-based interface from Olimex). For those without a breakout board, you can find some schematics for a board which can be built cheaply [here](https://www.gp2x.dev/devboard/). Note that on some units, the JTAG connection seems unreliable.
 
