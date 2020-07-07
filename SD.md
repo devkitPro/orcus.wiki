@@ -1,5 +1,5 @@
 # SD card access
-At present, only reading files from FAT12/16/32 filesystems is supported. I've tested the code with cards which implement various different versions of the applicable standards, including a 16M MMC, 32M SD (1.x), a 512M SD (2.x), 2G SD (2.x), 16G SDHC and 32G SDXC.
+At present, only **reading** files from FAT12/16/32 filesystems is supported. I've tested the code with cards which implement various different versions of the applicable standards, including a 16M MMC, 32M SD (1.x), a 512M SD (2.x), 2G SD (2.x), 16G SDHC and 32G SDXC.
 
 I would strongly recommend you use libfat to access SD cards, but it is possible to access them directly if you wish.
 
