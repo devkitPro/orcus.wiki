@@ -28,3 +28,6 @@ while(somethingHasNotFinished()) {
   }
 }
 ```
+
+## Sleep
+You can use the standard `usleep` and `nanosleep` functions to pause execution for an arbitrary amount of time. Internally, these call through to `timerSleepNs` which you can call directly if you wish.
