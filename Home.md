@@ -5,7 +5,7 @@ Orcus is a bare metal library for GP2X development, intended for use on top of d
 It works on both F100 and F200 transparently (i.e. you do not need to release separate binaries as used to be common practice), but does not support later Pollux-based hardware (i.e. F300, Wiz, Caanoo).
 
 ## Current features
-* Buttons
+* [[Buttons]] (and joystick)
 * RGB layers (palette modes not yet fully supported)
 * [[ARM940T]]
 * Audio
