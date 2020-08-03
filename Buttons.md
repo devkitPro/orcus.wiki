@@ -12,3 +12,5 @@ if((buttons & A) || (buttons & B)) {
 }
 ```
 
+The following buttons are available (note, the joystick is digital and behaves as if it were a series of buttons representing each direction - the F200 has no diagonals):
+`A`, `B`, `X`, `Y`, `START`, `SELECT`, `UP`, `DOWN`, `LEFT`, `RIGHT`, `UP_LEFT`, `UP_RIGHT`, `DOWN_LEFT`, `DOWN_RIGHT`, `VOL_UP`, `VOL_DOWN`, `STICK`, `L`, `R`
