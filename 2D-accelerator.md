@@ -50,6 +50,15 @@ The 1bpp format is a bitset, where 1 represents the foreground colour, and 0 the
 ### Pattern fill
 Fill an area with an 8x8 pattern, expanding 1bpp patterns using the given colours.
 
+This example draws a 1px chequerboard example with alternate pixels in green and red:
+```c
+  pattern[0] = 0xAA55AA55;
+  pattern[1] = 0xAA55AA55;
+  rgbPatternFill(screen, &((Rect){240, 0, 60, 60}), &((RasterPattern){GREEN, RED, B1BPP, 0}), false);
+  rgbRasterRun();
+  rgbRasterWaitComplete();
+```
+
 ### Solid fill
 A variant on a pattern fill, where both the foreground and background colours of the pattern are set to a single colour resulting in a region filled with a solid colour.
 
