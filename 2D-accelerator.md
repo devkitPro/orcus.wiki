@@ -1,6 +1,6 @@
 # Overview
 
-`2D acceleration is supported from Orcus 1.2.0`
+`2D acceleration will be supported from Orcus 1.2.0`
 
 The MMSP2 chip within the GP2X has a simple 2D accelerator. It is designed for accelerating the drawing of a Windows CE UI, but the same features can be of use when writing games. It supports two kinds of acceleration: GDI ternary raster operations (blitting and filling); and rotation.
 
@@ -25,6 +25,27 @@ The following example configures a transparency colour of magenta in RGB565 form
 
 ### 1bpp render
 Render a 1bpp image to a destination of any colour format, specifying foreground and background colours in the destination format to be used when rendering. This is useful for fonts and possibly some icons.
+
+As an example, the following code defines an 8x8 1bpp graphic in the shape of the letter 'A', then renders it to the screen in red at `(8, 18)`.
+```c
+  uint8_t letterA[8] = {0x18, 0x24, 0x42, 0x42, 0x7E, 0x42, 0x42, 0x42};
+  Graphic* letterAG = &((Graphic){letterA, 8, 8, B1BPP});
+  rgbBlit1bpp(letterAG, &((Rect){0, 0, 8, 8}), screen, 8, 188, true, RED, MAGENTA);
+  rgbRasterRun();
+  rgbRasterWaitComplete();
+```
+
+The 1bpp format is a bitset, where 1 represents the foreground colour, and 0 the background colour. To expand on the previous example, this is how the graphic data for 'A' is stored:
+```
+0x18 = 0b00011000 = ...XX...
+0x24 = 0b00100100 = ..X..X..
+0x42 = 0b01000010 = .X....X.
+0x7E = 0b01111110 = .XXXXXX.
+0x42 = 0b01000010 = .X....X.
+0x42 = 0b01000010 = .X....X.
+0x42 = 0b01000010 = .X....X.
+
+```
 
 ### Pattern fill
 Fill an area with an 8x8 pattern, expanding 1bpp patterns using the given colours.
