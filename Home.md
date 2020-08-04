@@ -15,13 +15,13 @@ It works on both F100 and F200 transparently (i.e. you do not need to release se
 * [[Hardware timer|Hardware Timer]]
 * DMA copying
 * [[2D accelerator]] (blit, rotate, pattern fill)
+* Controlling clock speed
 
 ## Not yet supported
 * I2C (read serial number)
 * YUV layers
 * F200 touchscreen
 * Interrupts
-* Controlling clock speed
 
 # Documentation
 There is an API reference which I've uploaded here: [https://www.gp2x.dev/orcus](https://www.gp2x.dev/orcus)
