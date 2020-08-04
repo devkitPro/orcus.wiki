@@ -14,9 +14,9 @@ It works on both F100 and F200 transparently (i.e. you do not need to release se
 * NAND (useful for firmware development, like the [Open2x bootloader](https://github.com/Orkie/open2x-bootloader))
 * [[Hardware timer|Hardware Timer]]
 * DMA copying
+* [[2D accelerator]] (blit, rotate, pattern fill)
 
 ## Not yet supported
-* 2D accelerator (blit, rotate, pattern fill)
 * I2C (read serial number)
 * YUV layers
 * F200 touchscreen
