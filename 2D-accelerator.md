@@ -79,3 +79,6 @@ The following example draws a picture of the sun to `(120, 60)` on the screen, r
   rgbRotRun();
   rgbRotWaitComplete();
 ```
+
+# Accelerator in action
+![A photo of the 2D accelerator running](https://gp2x.dev/images/orcus/2dexample.jpg)
