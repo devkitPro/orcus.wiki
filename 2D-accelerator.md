@@ -26,7 +26,7 @@ The following example configures a transparency colour of magenta in RGB565 form
 ### 1bpp render
 Render a 1bpp image to a destination of any colour format, specifying foreground and background colours in the destination format to be used when rendering. This is useful for fonts and possibly some icons.
 
-As an example, the following code defines an 8x8 1bpp graphic in the shape of the letter 'A', then renders it to the screen in red at `(8, 18)`.
+As an example, the following code defines an 8x8 1bpp graphic in the shape of the letter 'A', then renders it to the screen in red with a transparent background at `(8, 18)`.
 ```c
   uint8_t letterA[8] = {0x18, 0x24, 0x42, 0x42, 0x7E, 0x42, 0x42, 0x42};
   Graphic* letterAG = &((Graphic){letterA, 8, 8, B1BPP});
