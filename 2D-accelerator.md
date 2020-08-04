@@ -50,7 +50,7 @@ The 1bpp format is a bitset, where 1 represents the foreground colour, and 0 the
 ### Pattern fill
 Fill an area with an 8x8 pattern, expanding 1bpp patterns using the given colours.
 
-This example draws a 1px chequerboard example with alternate pixels in green and red:
+This example fills an area on the screen from `(240, 0)` and `(60, 60)` pixels wide/high a 1px chequerboard pattern where alternate pixels are green and red:
 ```c
   pattern[0] = 0xAA55AA55;
   pattern[1] = 0xAA55AA55;
