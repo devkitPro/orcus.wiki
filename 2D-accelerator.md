@@ -16,7 +16,7 @@ Copy a rectangular region of graphical data onto another graphic, optionally omi
 
 The following example configures a transparency colour of magenta in RGB565 format and copies an rectangle from `(0, 0)` of width and height `(60, 60)` within an image of the Sun onto the screen at (12, 34), blocking until the operation has completed:
 ```c
-  rgbSetTransparencyColour(MAGENTA);
+  rgbSetTransparencyColour(0xF81F);
   rgbBlit(sun, &((Rect){0, 0, 60, 60}),
 	  screen, 12, 34, true);
   rgbRasterRun();
