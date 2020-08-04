@@ -70,4 +70,12 @@ This example fills an area on the screen from `(180, 0)` which is `(60, 60)` pix
 ```
 
 ## Rotation
-The rotation hardware is more limited than that for running raster operations. It can perform a simple graphic copy from one block of memory to another, while also rotating the source image by 0, 90, 180 or 270 degrees. It does not however support transparency of any kind, so one would have to first rotate to an off-screen portion of memory, then use the raster blit if transparency is required.
+The rotation hardware is more limited than that for running raster operations. It can perform a simple graphic copy from one block of memory to another, while also rotating the source image by 0, 90, 180 or 270 degrees clockwise. It does **not support transparency of any kind**, so one would have to first rotate to an off-screen portion of memory, then use the raster blit if transparency is required.
+
+The following example draws a picture of the sun to `(120, 60)` on the screen, rotated by 180 degrees.
+```c
+  rgbRotBlit(sun, &((Rect){0, 0, 60, 60}),
+	     screen, 120, 60, DEG180);
+  rgbRotRun();
+  rgbRotWaitComplete();
+```
