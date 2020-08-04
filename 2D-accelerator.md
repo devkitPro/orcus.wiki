@@ -14,6 +14,15 @@ The 'pattern' is an 8x8 graphic which can be 1bpp, 8bpp (palette) or 16bpp (RGB5
 ### Blit
 Copy a rectangular region of graphical data onto another graphic, optionally omitting a specific colour which is defined as the transparent colour (by default this is `0xF81F`, magenta in Orcus).
 
+The following example configures a transparency colour of magenta in RGB565 format and copies an rectangle from `(0, 0)` of width and height `(60, 60)` within an image of the Sun onto the screen at (12, 34), blocking until the operation has completed:
+```c
+  rgbSetTransparencyColour(MAGENTA);
+  rgbBlit(sun, &((Rect){0, 0, 60, 60}),
+	  screen, 12, 34, true);
+  rgbRasterRun();
+  rgbRasterWaitComplete();
+```
+
 ### 1bpp render
 Render a 1bpp image to a destination of any colour format, specifying foreground and background colours in the destination format to be used when rendering. This is useful for fonts and possibly some icons.
 
