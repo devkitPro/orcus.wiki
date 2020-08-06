@@ -16,7 +16,7 @@ It works on both F100 and F200 transparently (i.e. you do not need to release se
 * DMA copying
 * [[2D accelerator]] (blit, rotate, pattern fill)
 * Controlling clock speed
-* [[MMU]] (PU on ARM940T is not yet supported)
+* [[MMU and PU]]
 
 ## Not yet supported
 * I2C (read serial number)
