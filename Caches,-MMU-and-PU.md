@@ -10,6 +10,11 @@ This page is not intended to be a complete guide, to understand how the caches, 
 * [ARM920T](https://developer.arm.com/documentation/ddi0151/c/memory-management-unit?lang=en)
 * [ARM940T](https://developer.arm.com/documentation/ddi0092/b/protection-unit?lang=en)
 
+## Caches
+The ARM CPUs have two caches, an instruction cache and a data cache. In order to use the data cache, the MMU must be turned on. Most users will want both of these caches enabled, on both CPUs for improved performance.
+
 ## MMU
+The MMU (Memory Management Unit) present on the ARM920T allows one to control caching, access permissions, and virtual memory (remapping pages of physical memory into a virtual address space).
 
 ## PU
+The PU (Protection Unit) on the ARM940T is a cut down version of the MMU which doesn't have virtual memory features. One can define 8 memory regions, controlling caching and access permissions for each.
