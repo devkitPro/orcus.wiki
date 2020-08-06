@@ -25,3 +25,5 @@ This creates a simple L1 table for the MMU consisting of 1MB sections with cachi
 
 ## PU
 The PU (Protection Unit) on the ARM940T is a cut down version of the MMU which doesn't have virtual memory features. One can define 8 memory regions, controlling caching and access permissions for each.
+
+At present there is no helper function to simplify enabling the PU.
