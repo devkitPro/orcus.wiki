@@ -6,7 +6,7 @@ It works on both F100 and F200 transparently (i.e. you do not need to release se
 
 ## Current features
 * [[Buttons]] (and joystick)
-* RGB layers (palette modes not yet fully supported)
+* [[RGB layers]]
 * [[ARM940T]]
 * Audio
 * [[SD card|SD]] (read-only at present)
