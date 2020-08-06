@@ -23,7 +23,7 @@ On the ARM920T, most users should just call the helper function included in Orcu
 mmuCachesInitOn();
 ```
 
-This creates a simple L1 table for the MMU consisting of 1MB sections with caching and buffering enabled, with no access controls, as well as enabling the instruction and data caching.
+This creates a simple L1 table for the MMU consisting of 1MB sections with caching and buffering enabled for the first 64M (RAM), with no access controls, as well as enabling the instruction and data caching.
 
 ## PU
 The PU (Protection Unit) on the ARM940T is a cut down version of the MMU which doesn't have virtual memory features. One can define 8 memory regions, controlling caching and access permissions for each.
