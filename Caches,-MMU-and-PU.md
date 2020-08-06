@@ -16,5 +16,12 @@ The ARM CPUs have two caches, an instruction cache and a data cache. In order to
 ## MMU
 The MMU (Memory Management Unit) present on the ARM920T allows one to control caching, access permissions, and virtual memory (remapping pages of physical memory into a virtual address space).
 
+On the ARM920T, most users should just call the helper function included in Orcus:
+```c
+mmuCachesInitOn();
+```
+
+This creates a simple L1 table for the MMU consisting of 1MB sections with caching and buffering enabled, with no access controls, as well as enabling the instruction and data caching.
+
 ## PU
 The PU (Protection Unit) on the ARM940T is a cut down version of the MMU which doesn't have virtual memory features. One can define 8 memory regions, controlling caching and access permissions for each.
