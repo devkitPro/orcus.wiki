@@ -16,7 +16,7 @@ It works on both F100 and F200 transparently (i.e. you do not need to release se
 * DMA copying
 * [[2D accelerator]] (blit, rotate, pattern fill)
 * Controlling clock speed
-* [[MMU and PU]]
+* [[Caches, MMU and PU]]
 
 ## Not yet supported
 * I2C (read serial number)
