@@ -10,6 +10,8 @@ This page is not intended to be a complete guide, to understand how the caches, 
 * [ARM920T](https://developer.arm.com/documentation/ddi0151/c/memory-management-unit?lang=en)
 * [ARM940T](https://developer.arm.com/documentation/ddi0092/b/protection-unit?lang=en)
 
+Take a look at the [cachemmu](https://github.com/devkitPro/gp2x-examples/tree/master/cachemmu) example.
+
 ## Caches
 The ARM CPUs have two caches, an instruction cache and a data cache. In order to use the data cache, the MMU must be turned on. Most users will want both of these caches enabled, on both CPUs for improved performance.
 
