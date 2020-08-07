@@ -13,9 +13,18 @@ The RGB layers can be configured to use a variety of colour modes by using `rgbS
 | RGB565 | 16 | 0xAAAABBBB | 16 bits per pixel in RGB565 format |
 | RGB888 | 24 | 0xBBAAAAAA | 24 bits per pixel in RGB888 format, no gaps between pixels |
 
-# Blending
+## Blending
+Where layers overlap, there are 3 options for how to combine the pixels: no blending (lower numbered regions appear on top of higher numbers); alpha blending (each layer has an individually controllable alpha value); colour key (pixels of a particular colour are not drawn to the screen).
 
-# Sync
+### Alpha
+
+One can enable alpha blending for a layer using `rgbRegionBlendAlpha(region, alpha)` where alpha is 0 - 15.
+
+### Colour key
+
+When colour key blending is enabled for a layer (`rgbRegionBlendColourKey()`), a particular colour of pixel will not be drawn to the screen if it is found within the pixel data. All layers share a single transparency colour, which can be set with `rgbColourKey()`.
+
+## Sync
 Orcus provides utility functions for detecting and/or waiting for V/HSync - it is recommended to wait until in a sync period before updating graphic data on the screen, or changing the framebuffer address in order to prevent tearing.
 
 `lcdWaitNextVsync()`, `lcdWaitNextHSync()`
