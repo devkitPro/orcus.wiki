@@ -16,6 +16,8 @@ The RGB layers can be configured to use a variety of colour modes by using `rgbS
 ## Enabling layers
 To enable a layer, one must first set the pixel format and the base address of the graphic data, then configure the position of the layer and finally turn it on:
 ```c
+  #define RED 0xF800
+
   uint16_t* fb = malloc(320*240*2);
 
   rgbSetPixelFormat(RGB565);
