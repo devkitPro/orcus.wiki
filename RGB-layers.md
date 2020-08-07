@@ -12,3 +12,10 @@ The RGB layers can be configured to use a variety of colour modes by using `rgbS
 | P8BPP | 8 | 0xAABBCCDD | Each byte is an index into the hardware colour palette (up to 256 colours) |
 | RGB565 | 16 | 0xAAAABBBB | 16 bits per pixel in RGB565 format |
 | RGB888 | 24 | 0xBBAAAAAA | 24 bits per pixel in RGB888 format, no gaps between pixels |
+
+# Blending
+
+# Sync
+Orcus provides utility functions for detecting and/or waiting for V/HSync - it is recommended to wait until in a sync period before updating graphic data on the screen, or changing the framebuffer address in order to prevent tearing.
+
+`lcdWaitNextVsync()`, `lcdWaitNextHSync()`
