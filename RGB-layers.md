@@ -6,7 +6,7 @@ All layers must use the same colour mode, and use consecutive blocks of memory (
 ## Colour modes
 The RGB layers can be configured to use a variety of colour modes by using `rgbSetPixelFormat(format)`, these are summarised below.
 
-| Mode | Bits per pixel | Word data format | Note |
+| Mode | Bits per pixel | Word data format (letters represent pixels) | Note |
 | - | - | - | - |
 | P4BPP | 4 | 0xABCDEFGH | Each nibble is an index into the hardware colour palette (up to 16 colours) |
 | P8BPP | 8 | 0xAABBCCDD | Each byte is an index into the hardware colour palette (up to 256 colours) |
