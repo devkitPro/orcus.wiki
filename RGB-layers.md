@@ -1,0 +1,14 @@
+# Introduction
+The MMSP2 supports 5 RGB layers, of which the first four (`REGION1` - `REGION4` in Orcus) are of configurable size and position; `REGION5` is always the full size of the screen (320x240). One can turn all the layers on and off individually, as well as specify alpha blending when overlaid on one another, and colour key transparency.
+
+All layers must use the same colour mode, and use consecutive blocks of memory (i.e. one has to allocate enough space for all the layers one wishes to use).
+
+## Colour modes
+The RGB layers can be configured to use a variety of colour modes by using `rgbSetPixelFormat(format)`, these are summarised below.
+
+| Mode | Bits per pixel | Word data format | Note |
+| - | - | - | - |
+| P4BPP | 4 | 0xABCDEFGH | Each nibble is an index into the hardware colour palette (up to 16 colours) |
+| P8BPP | 8 | 0xAABBCCDD | Each byte is an index into the hardware colour palette (up to 256 colours) |
+| RGB565 | 16 | 0xAAAABBBB | 16 bits per pixel in RGB565 format |
+| RGB888 | 24 | 0xBBAAAAAA | 24 bits per pixel in RGB888 format, no gaps between pixels |
