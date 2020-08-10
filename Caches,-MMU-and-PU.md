@@ -18,7 +18,7 @@ The ARM CPUs have two caches, an instruction cache and a data cache. In order to
 ## MMU
 The MMU (Memory Management Unit) present on the ARM920T allows one to control caching, access permissions, and virtual memory (remapping pages of physical memory into a virtual address space).
 
-On the ARM920T, most users should just call the helper function included in Orcus:
+On the ARM920T, most users should just call the helper function included in Orcus **after calling gp2xInit**:
 ```c
 mmuCachesInitOn();
 ```
@@ -28,4 +28,10 @@ This creates a simple L1 table for the MMU consisting of 1MB sections with cachi
 ## PU
 The PU (Protection Unit) on the ARM940T is a cut down version of the MMU which doesn't have virtual memory features. One can define 8 memory regions, controlling caching and access permissions for each.
 
-At present there is no helper function to simplify enabling the PU.
+There is an equivalent helper function to enable a simple setup (first 64M RAM no access controls, instruction and data cache enabled, rest of the 4G address space not cached.
+
+```c
+puCachesInitOn()
+```
+
+Note that unlike the ARM920, the instruction cache won't have any effect on the ARM940 unless the PU is enabled and the region is marked as cachable, so it is highly recommended you always enable the PU on the ARM940. If you try to access a memory address not covered by an enabled region, you will get a data abort exception.
