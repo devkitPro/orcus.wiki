@@ -15,7 +15,7 @@ It works on both F100 and F200 transparently (i.e. you do not need to release se
 * [[Hardware timer|Hardware Timer]]
 * DMA copying
 * [[2D accelerator]] (blit, rotate, pattern fill)
-* Controlling clock speed
+* [[Controlling clock speed|CPU clock]]
 * [[Caches, MMU and PU]]
 
 ## Not yet supported
