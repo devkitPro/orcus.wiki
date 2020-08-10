@@ -25,4 +25,6 @@ It works on both F100 and F200 transparently (i.e. you do not need to release se
 * Interrupts
 
 # Documentation
-There is an API reference which I've uploaded here: [https://www.gp2x.dev/orcus](https://www.gp2x.dev/orcus)
+API reference: [https://www.gp2x.dev/orcus](https://www.gp2x.dev/orcus)
+
+Examples: [https://github.com/devkitPro/gp2x-examples](https://github.com/devkitPro/gp2x-examples)
