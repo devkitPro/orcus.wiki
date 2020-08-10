@@ -1,7 +1,5 @@
 # Overview
 
-`2D acceleration will be supported from Orcus 1.2.0`
-
 The MMSP2 chip within the GP2X has a simple 2D accelerator. It is designed for accelerating the drawing of a Windows CE UI, but the same features can be of use when writing games. It supports two kinds of acceleration: GDI ternary raster operations (blitting and filling); and rotation.
 
 Both are run asynchronously, meaning you can get on with other work on the CPU at the same time. Helper functions are provided to wait for completion if desired (`rgbRasterIsRunning()`, `rgbRasterWaitComplete()`, `rgbRotIsRunning()`, `rgbRotWaitComplete()`).
