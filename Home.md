@@ -9,7 +9,7 @@ It works on both F100 and F200 transparently (i.e. you do not need to release se
 * [[RGB layers]]
 * [[ARM940T]]
 * Audio
-* [[SD card|SD]] (read-only at present)
+* [[SD card|SD]]
 * UART (by default set up as 11520 8N1 serial console)
 * NAND (useful for firmware development, like the [Open2x bootloader](https://github.com/Orkie/open2x-bootloader))
 * [[Hardware timer|Hardware Timer]]
