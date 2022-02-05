@@ -29,4 +29,4 @@ As with any other C program, argv[0] will contain the o2x file path/name so you 
 
 ## Direct access
 
-If for some reason you want to access the card directly, you need to call `sdInit` first, which will return 0 on success. Then you can use `sdReadBlocks` as documented in the Orcus API reference.
+If for some reason you want to access the card directly, you need to call `sdInit` first, which will return 0 on success. Then you can use `sdReadBlocks` and `sdWriteBlocks` as documented in the Orcus API reference.
