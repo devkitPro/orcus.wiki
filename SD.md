@@ -1,5 +1,5 @@
 # SD card access
-`Writing to SD will be supported from Orcus 1.3.0 (currently git master)`
+`Writing to SD will is supported from Orcus 1.3.0`
 
 At present, reading and writing files from FAT12/16/32 filesystems is supported. This has been tested with cards which implement various different versions of the applicable standards, including a 16M MMC, 32M SD (1.x), a 512M SD (2.x), 2G SD (2.x), 16G SDHC and 32G SDXC.
 
